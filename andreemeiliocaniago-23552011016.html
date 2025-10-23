@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/andreemeiliocaniago-23552011016.css">
+</head>
+<body>
+    <div class="main-content">
+        <h1>Pendaftaran Event Kampus</h1>
+
+        <!-- FORM PENDAFTARAN -->
+        <div class="panel-form">
+            <form method="POST" action="#">
+                <div class="row-form">
+                    <label  for="full_name">
+                        Nama Lengkap
+                    </label>
+                    <input type="text" name="full_name" id="full_name" placeholder="Masukkan nama lengkap">
+                    <p class="hint-error" id="error-nama-lengkap" hidden>Nama lengkap harus diisi</p>
+                </div>
+                <div class="row-form">
+                    <label for="email">
+                        Email
+                    </label>
+                    <input type="text" name="email" id="email" placeholder="Masukkan email aktif">
+                    <p class="hint-error" id="error-email" hidden>Email harus diisi</p>
+                </div>
+                <div class="row-form">
+                    <label for="andreemeiliocaniago-23552011016">
+                        NIM
+                    </label>
+                    <input type="number" name="andreemeiliocaniago-23552011016" id="andreemeiliocaniago-23552011016" placeholder="masukkan NIM">
+                    <p class="hint-error" id="error-nim" hidden>NIM harus diisi</p>
+                </div>
+                <div class="row-form">
+                    <label for="phone_number">
+                        Nomor Telepon / Whatsapp
+                    </label>
+                    <input type="number" name="phone_number" id="phone_number" placeholder="Masukkan no tpl/WA">
+                    <p class="hint-error" id="error-phone-wa" hidden>Nomor tlp / Whatsapp harus diisi</p>
+                </div>
+                <div class="row-form">
+                    <label for="universitas">
+                        Universitas
+                    </label>
+                    <select name="universitas" id="universitas">
+                        <option value="none">-- Pilih Universitas --</option>
+                        <option value="UTB">
+                            Universitas Teknologi Bandung
+                        </option>
+                        <option value="UPI">Universitas Pendidian Indonesia</option>
+                        <option value="TLK">Telkom Universitas</option>
+                    </select>
+                    <p class="hint-error" id="error-universitas" hidden>Universitas harus dipilih</p>
+                </div>
+                <div class="row-form">
+                    <label for="program_studi">
+                        Program Studi
+                    </label>
+                    <select name="program_studi" id="program_studi">
+                        <option value="none">-- Pilih Program Studi --</option>
+                        <option value="TIF">
+                            Teknik Informatika
+                        </option>
+                        <option value="FSK">Fisika </option>
+                        <option value="TKE">Teknik Elektro</option>
+                    </select>
+                    <p class="hint-error" id="error-program-studi" hidden>Program studi belum dipilih</p>
+                </div>
+                <div class="row-form-term">
+                    <input class="termservice" type="checkbox" name="term_and_service" id="term_and_service">
+                    <label for="term_and_service" class="termservice">
+                        Saya setuju dengan syarat dan ketentuan
+                    </label>
+                    <p class="hint-error" id="error-term-and-service" hidden>Term and service harus dicentang</p>
+                </div>
+
+                <div class="footer-form">
+                    <button type="button" id="btn_submit_form">KIRIM</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 - Dibuat oleh Andree Meilio Caniago</p>
+        </div>
+    </div>
+
+    <script src="js/andreemeilioc-23552011016.js"></script>
+</body>
+</html>
